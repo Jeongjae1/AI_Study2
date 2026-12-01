@@ -1,5 +1,5 @@
 {
-  "day": 82,
+  "day": 83,
   "stage": "7단계 MLOps/배포",
   "topics": [
     {
@@ -575,6 +575,13 @@
       "topic": "MLOps에서 LLMOps로의 전환: LLM 수명 주기 관리 및 FinOps(비용 최적화)",
       "stage": "7단계 MLOps/배포",
       "next_preview": "온디바이스 AI를 위한 엣지 배포: ONNX Runtime과 TensorRT 경량 추론 최적화"
+    },
+    {
+      "day": 83,
+      "date": "2026-12-01",
+      "topic": "온디바이스 AI를 위한 엣지 배포: ONNX Runtime과 TensorRT 경량 추론 최적화",
+      "stage": "7단계 MLOps/배포",
+      "next_preview": "모바일 환경에 특화된 모델 경량화 및 프루닝(Pruning) 기법"
     }
   ]
 }
