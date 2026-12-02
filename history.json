@@ -1,5 +1,5 @@
 {
-  "day": 83,
+  "day": 84,
   "stage": "7단계 MLOps/배포",
   "topics": [
     {
@@ -582,6 +582,13 @@
       "topic": "온디바이스 AI를 위한 엣지 배포: ONNX Runtime과 TensorRT 경량 추론 최적화",
       "stage": "7단계 MLOps/배포",
       "next_preview": "모바일 환경에 특화된 모델 경량화 및 프루닝(Pruning) 기법"
+    },
+    {
+      "day": 84,
+      "date": "2026-12-02",
+      "topic": "가중치 프루닝과 지식 증류",
+      "stage": "7단계 MLOps/배포",
+      "next_preview": "온디바이스 AI를 위한 양자화와 프루닝의 실무 통합 적용"
     }
   ]
 }
