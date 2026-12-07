@@ -1,5 +1,5 @@
 {
-  "day": 86,
+  "day": 87,
   "stage": "7단계 MLOps/배포",
   "topics": [
     {
@@ -603,6 +603,13 @@
       "topic": "대규모 AI 서빙을 위한 KEDA 기반 오토스케일링과 부하 분산",
       "stage": "7단계 MLOps/배포",
       "next_preview": "LLM 게이트웨이(LiteLLM)와 지능형 라우팅 아키텍처"
+    },
+    {
+      "day": 87,
+      "date": "2026-12-07",
+      "topic": "LLM 게이트웨이(LiteLLM)와 지능형 라우팅 아키텍처",
+      "stage": "7단계 MLOps/배포",
+      "next_preview": "Ray Serve를 활용한 분산 멀티 모델 서빙 및 마이크로서비스 오케스트레이션"
     }
   ]
 }
