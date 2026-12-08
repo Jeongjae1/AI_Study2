@@ -1,5 +1,5 @@
 {
-  "day": 87,
+  "day": 88,
   "stage": "7단계 MLOps/배포",
   "topics": [
     {
@@ -610,6 +610,13 @@
       "topic": "LLM 게이트웨이(LiteLLM)와 지능형 라우팅 아키텍처",
       "stage": "7단계 MLOps/배포",
       "next_preview": "Ray Serve를 활용한 분산 멀티 모델 서빙 및 마이크로서비스 오케스트레이션"
+    },
+    {
+      "day": 88,
+      "date": "2026-12-08",
+      "topic": "Ray Serve를 활용한 분산 멀티 모델 서빙 및 마이크로서비스 오케스트레이션",
+      "stage": "7단계 MLOps/배포",
+      "next_preview": "DVC(Data Version Control)를 활용한 대용량 데이터 및 ML 파이프라인 버전 관리"
     }
   ]
 }
