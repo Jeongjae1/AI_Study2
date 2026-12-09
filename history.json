@@ -1,5 +1,5 @@
 {
-  "day": 88,
+  "day": 89,
   "stage": "7단계 MLOps/배포",
   "topics": [
     {
@@ -617,6 +617,13 @@
       "topic": "Ray Serve를 활용한 분산 멀티 모델 서빙 및 마이크로서비스 오케스트레이션",
       "stage": "7단계 MLOps/배포",
       "next_preview": "DVC(Data Version Control)를 활용한 대용량 데이터 및 ML 파이프라인 버전 관리"
+    },
+    {
+      "day": 89,
+      "date": "2026-12-09",
+      "topic": "DVC(Data Version Control)를 활용한 대용량 데이터 및 ML 파이프라인 버전 관리",
+      "stage": "7단계 MLOps/배포",
+      "next_preview": "OpenLineage와 DataHub를 활용한 데이터 계보(Data Lineage) 추적과 파이프라인 거버넌스 구축"
     }
   ]
 }
