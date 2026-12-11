@@ -1,5 +1,5 @@
 {
-  "day": 90,
+  "day": 91,
   "stage": "7단계 MLOps/배포",
   "topics": [
     {
@@ -631,6 +631,13 @@
       "topic": "OpenLineage와 DataHub를 활용한 데이터 계보(Data Lineage) 추적과 파이프라인 거버넌스 구축",
       "stage": "7단계 MLOps/배포",
       "next_preview": "MLOps/LLMOps 완성을 위한 엔드투엔드 파이프라인 아키텍처 설계와 통합 종합 실전"
+    },
+    {
+      "day": 91,
+      "date": "2026-12-11",
+      "topic": "엔드투엔드 MLOps/LLMOps 통합 아키텍처 설계",
+      "stage": "7단계 MLOps/배포",
+      "next_preview": "AI 시스템 보안, 권한 관리 및 규제 컴플라이언스 대응 체계"
     }
   ]
 }
