@@ -1,5 +1,5 @@
 {
-  "day": 94,
+  "day": 95,
   "stage": "7단계 MLOps/배포",
   "topics": [
     {
@@ -659,6 +659,13 @@
       "topic": "멀티 클라우드 AI 서빙 아키텍처 및 글로벌 트래픽 분산",
       "stage": "7단계 MLOps/배포",
       "next_preview": "AI 인프라의 지속가능성을 위한 Green AI 및 탄소 발자국 모니터링 최적화"
+    },
+    {
+      "day": 95,
+      "date": "2026-12-17",
+      "topic": "Green AI와 탄소 발자국 모니터링 및 에너지 효율화",
+      "stage": "7단계 MLOps/배포",
+      "next_preview": "프로덕션 AI 시스템 장애 대응 프로세스와 포스트모텀(Post-mortem) 분석 문화"
     }
   ]
 }
