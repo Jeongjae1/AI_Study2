@@ -1,5 +1,5 @@
 {
-  "day": 95,
+  "day": 96,
   "stage": "7단계 MLOps/배포",
   "topics": [
     {
@@ -666,6 +666,13 @@
       "topic": "Green AI와 탄소 발자국 모니터링 및 에너지 효율화",
       "stage": "7단계 MLOps/배포",
       "next_preview": "프로덕션 AI 시스템 장애 대응 프로세스와 포스트모텀(Post-mortem) 분석 문화"
+    },
+    {
+      "day": 96,
+      "date": "2026-12-18",
+      "topic": "프로덕션 AI 시스템 장애 대응 프로세스와 포스트모텀 분석 문화",
+      "stage": "7단계 MLOps/배포",
+      "next_preview": "카오스 엔지니어링을 활용한 AI 서빙 인프라의 사전 내결함성 검증"
     }
   ]
 }
