@@ -1,5 +1,5 @@
 {
-  "day": 102,
+  "day": 103,
   "stage": "7단계 MLOps/배포",
   "topics": [
     {
@@ -715,6 +715,13 @@
       "topic": "멀티모달 모델(VLM) 서빙 최적화: vLLM 기반 멀티모달 인퍼런스와 비전 토큰 압축",
       "stage": "7단계 MLOps/배포",
       "next_preview": "멀티모달 RAG 아키텍처와 ColPali 기반 비전-문서 임베딩 검색 파이프라인"
+    },
+    {
+      "day": 103,
+      "date": "2026-12-29",
+      "topic": "멀티모달 RAG 아키텍처와 ColPali 기반 비전-문서 임베딩 검색 파이프라인",
+      "stage": "7단계 MLOps/배포",
+      "next_preview": "오디오-언어 통합 모델(Audio-LLM) 서빙과 실시간 스트리밍 음성 파이프라인 구축"
     }
   ]
 }
