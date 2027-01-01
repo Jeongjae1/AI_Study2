@@ -1,5 +1,5 @@
 {
-  "day": 105,
+  "day": 106,
   "stage": "7단계 MLOps/배포",
   "topics": [
     {
@@ -736,6 +736,13 @@
       "topic": "LLM 코드 인터프리터를 위한 격리된 샌드박스(E2B/gVisor) 보안 실행 인프라 구축",
       "stage": "7단계 MLOps/배포",
       "next_preview": "엔터프라이즈 MLOps를 위한 모델 카드(Model Cards) 자동 생성과 AI 시스템 투명성 감사 체계 구축"
+    },
+    {
+      "day": 106,
+      "date": "2027-01-01",
+      "topic": "모델 카드 자동 생성과 AI 투명성 감사 체계",
+      "stage": "7단계 MLOps/배포",
+      "next_preview": "모델 선셋(Model Sunsetting)과 안전한 폐기 전략"
     }
   ]
 }
